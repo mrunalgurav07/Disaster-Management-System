@@ -1,0 +1,109 @@
+/* Login Container */
+html, body {
+  height: 100%;
+  background-color: #c9d2db !important; /* Light blue */
+}
+
+.login-container {
+  width: 90%;
+  margin: 50px auto;
+  padding: 30px;
+  background: #f9f9f9;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 30px;
+  color: #3d3b3b;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+h2 {
+  margin-bottom: 20px;
+  color: #555;
+  font-family: sans-serif;
+  font-weight: 100;
+  font-size: x-large;
+}
+
+h4 {
+  margin: auto;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  color: #555;
+  margin-bottom: 9px;
+  font-weight: 300;
+}
+
+/* Form Inputs */
+.input-group {
+  position: relative;
+}
+
+.input-group .icon {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  color: #868686;
+}
+
+.input-group input {
+  width: 90%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 1px;
+}
+
+/* Buttons */
+.sign-in {
+  width: 97%;
+  background-color: #28a745;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 10px;
+  cursor: pointer;
+  font-size: medium;
+}
+
+.sign-in:hover {
+  background-color: #218838;
+}
+
+.forget-pass {
+  width: 97%;
+  background-color: #f39c12;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 4px;
+  margin-top: 7px;
+  cursor: pointer;
+  font-size: medium;
+}
+
+.forget-pass:hover {
+  background-color: #e08e0b;
+}
+
+/* Error Message */
+.login-container p {
+  margin-top: 15px;
+  color: red;
+}
+
+.icon {
+  padding: 10px;
+}
+
+/* Responsive design for small screens */
+@media (max-width: 700px) {
+  .login-container {
+    padding: 20px;
+    margin-top: 30px;
+  }
+}

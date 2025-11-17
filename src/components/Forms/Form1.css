@@ -1,0 +1,91 @@
+.form-conatiner {
+  background: white;
+  width: 100%;
+  height: 100vh;
+}
+
+.form1-wrapper {
+  background: white;
+  border: 1px solid #f7f4f4;
+  border-radius: 1px;
+  padding: 90px;
+  margin: 20px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.form1-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.form1-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  line-height: 1;
+  opacity: .2;
+}
+
+.form1-close:hover {
+  color: black;
+  opacity: .5;
+}
+
+.form1-content {
+  margin-top: 20px;
+}
+
+.form1-message {
+  background-color: #f2dede;
+  border-color: #ebccd1;
+  padding: 15px 40px 15px 15px; /* right padding for close button */
+  margin-bottom: 20px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  position: relative; /* Needed for absolute positioning of the close button */
+}
+
+.form1-message .error-text {
+  color: #a94442;
+  margin: 0;
+  font-weight: 450;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.form1-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.form1-table {
+  border: 1px solid #929292;
+  padding: 10px;
+  text-align: center;
+}
+
+.form1-center-text  {
+  text-align: center;
+  /* font-weight: 450; */
+  font-size: 90px;
+}
+
+.form1-center-text1 {
+  text-align: center;
+  font-weight: 500;
+  font-size: 15px;
+  padding: 50px;
+}
+
+.form1-footer {
+  text-align: right;
+  font-weight: 400;
+  margin-top: 40px;
+  font-size: 20px;
+}

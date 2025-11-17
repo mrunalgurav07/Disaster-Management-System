@@ -1,0 +1,182 @@
+  .navbar {
+    background-color: #3c8dbc;
+    border: none;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    color: white;
+    width: 80%;
+    position: fixed;
+    top: 0;
+    left: 20%;
+    z-index: 1000;
+  }
+
+  .icon-bar {
+    display: block;
+    width: 22px;
+    height: 2px;
+    margin: 4px auto;
+    background-color: white;
+  }
+  
+  .navbar-custom-menu {
+    margin-left: auto;
+    margin-right: 1.2%;
+  }
+  
+  .navbar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+  }
+  
+  .user-menu {
+    position: relative;
+  }
+
+  .dropdown-toggle:hover {
+    background-color:#2d78a3;
+  }
+  
+  .user-menu > a {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .user-image {
+    border-radius: 50%;
+    height: 26px;
+    width: 26px;
+    margin-right: 10px;
+  }
+  
+  .dropdown-menu {
+    margin-top: 3px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    color: #333;
+    min-width: 35px;
+    width: 240px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    padding: 0;
+    overflow: hidden;
+  }
+  
+  .user-header {
+    text-align: center;
+    background-color: #3c8dbc;
+    color: white;
+    padding: 15px;
+  }
+  
+  .user-header img {
+    border-radius: 50%;
+    height: 60px;
+    width: 60px;
+    margin-bottom: 10px;
+  }
+  
+  .user-body {
+    padding: 10px;
+    border-top: 1px solid #eee;
+  }
+
+ .info {
+    font-size: small;
+    text-align: center ;
+    margin-left: 10px;
+    padding: 15px;
+    line-height: 1.4; 
+ }
+
+ .info i {
+  font-size: smaller;
+ }
+  
+  .user-body .row {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+  }
+  
+  .user-body .text-center {
+    width: 100%;
+    padding: 5px 0;
+    font-size: 14px;
+  }
+  
+  .user-body a {
+    color: #1f1d1d;
+    text-decoration: none;
+    display: block;
+  }
+  
+  .hidden-xs {
+    display: none;
+  }
+  
+  .top-name {
+    background-color: #3c8dbc;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    min-height: 50px;
+    font-weight: 400;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 20%;
+    z-index: 1000;
+  }
+
+  .district-name {
+  font-size: 0.85rem;
+  }
+
+  .office-title {
+    transition: opacity 0.3s ease;
+    font-size: medium;
+  }
+
+  .office-title.hide {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+
+  @media screen and (max-width: 768px) {
+    .top-name span {
+      font-size: 1.2rem;
+    }
+  }
+  
+  @media screen and (max-width: 768px) {
+    .top-name {
+      display: none;
+    }
+  }
+
+  @media screen and (max-width: 768px) {
+    .navbar {
+      width: 100%;
+      left: 0;
+      margin: 0;
+    }
+  }
+  
+
+  
+
+  
